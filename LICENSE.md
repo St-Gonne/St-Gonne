@@ -8,4 +8,4 @@ Plain English: you're welcome to read this, learn from it, and share it with cre
 
 Any source code published here in future will carry its own terms (planned: PolyForm Noncommercial 1.0.0) unless stated otherwise. This is building in the open. It is not open source.
 
-Permissions and questions: sharan.tulsiani@gmail.com
+Permissions and questions: contact @St-Gonne on GitHub.
