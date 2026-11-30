@@ -14,6 +14,24 @@ keep testing them against what I actually need. AI coding tools write the code.
 Some of it works well, some is still being figured out. I'm sharing the useful
 parts as they become ready.
 
+## If your startup reads spreadsheets
+
+Here's a small one to try with your team. Five cells go into a spreadsheet
+parser. Five come out. The check passes ... until someone asks how B2 was calculated.
+Read the saved value and you get `6`. Read the formula and you get `=A2*2`.
+
+I worked with Codex to build a check that points to the cell where the formula went missing.
+You can try it on an invented workbook, see the two results for yourself, then
+try the same check on a spreadsheet parser you use.
+[Try the exercise](https://github.com/St-Gonne/extractcheck/blob/main/docs/openpyxl-demo.md) ·
+[See the change and its tests](https://github.com/St-Gonne/extractcheck/pull/4)
+
+One contribution I particularly like came from someone else. An outside
+contributor added tests for invalid dates and daylight-saving changes in the
+phone-ingest toolkit. Those are exactly the kinds of details you want caught
+before sorting a pile of recordings by date.
+[Read the contributor's PR](https://github.com/St-Gonne/meetingintel-phone-ingest/pull/11)
+
 ## What I'm working on
 
 | Project | Why it exists | What you can get here |
