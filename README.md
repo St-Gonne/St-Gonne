@@ -39,12 +39,12 @@ before sorting a pile of recordings by date.
 
 | Project | Why it exists | What you can get here |
 | --- | --- | --- |
-| [MoneyMoney](https://github.com/St-Gonne/moneymoney) | Help my family see what we own, where the numbers come from and what's missing. Includes a simpler view being built for my dad. | Current Clarity source, a runnable local demo with invented data, screenshots and specific contribution issues. Real-data self-hosting still needs work. |
-| [MeetingIntel](https://github.com/St-Gonne/meeting-intelligence-system) | Turn private recordings into notes, follow-ups and a daily brief. | Application source, a model-free inbox demo, terminal instructions and lessons from use. Real-model setup is still an early contributor path. |
-| [MeetingIntel Phone Ingest](https://github.com/St-Gonne/meetingintel-phone-ingest) | Review timing and gaps before joining chunks of a phone recording. | An offline test suite and a CLI for fetching, reviewing and joining recordings. |
-| [Visual Speaker Lab](https://github.com/St-Gonne/visual-speaker-lab) | Explore when a meeting tile gives enough evidence to suggest where speech came from. | Six invented examples and a local HTML report. No video processing or identification. |
-| [Voice ID](https://github.com/St-Gonne/meeting-intelligence-system/blob/main/docs/VOICE_ID.md) | Suggest who spoke, with a person confirming the match and choosing what to retain. | A separate module inside MeetingIntel, a runnable synthetic lifecycle demo and calibration work to help with. |
 | [ExtractCheck](https://github.com/St-Gonne/extractcheck) | Find what a document extractor lost before trusting search built on top of it. | An offline, runnable benchmark using generated documents. |
+| [MeetingIntel](https://github.com/St-Gonne/meeting-intelligence-system) | Turn private recordings into notes, follow-ups and a daily brief. | Application source, a model-free inbox demo, terminal instructions and lessons from use. Real-model setup is still an early contributor path. |
+| [MoneyMoney](https://github.com/St-Gonne/moneymoney) | Help my family see what we own, where the numbers come from and what's missing. Includes a simpler view being built for my dad. | Current Clarity source, a runnable local demo with invented data, screenshots and specific contribution issues. Real-data self-hosting still needs work. |
+| [Visual Speaker Lab](https://github.com/St-Gonne/visual-speaker-lab) | Explore when a meeting tile gives enough evidence to suggest where speech came from. | Six invented examples and a local HTML report. No video processing or identification. |
+| [MeetingIntel Phone Ingest](https://github.com/St-Gonne/meetingintel-phone-ingest) | Review timing and gaps before joining chunks of a phone recording. | An offline test suite and a CLI for fetching, reviewing and joining recordings. |
+| [Voice ID](https://github.com/St-Gonne/meeting-intelligence-system/blob/main/docs/VOICE_ID.md) | Suggest who spoke, with a person confirming the match and choosing what to retain. | A separate module inside MeetingIntel, a runnable synthetic lifecycle demo and calibration work to help with. |
 | [AI Chief of Staff](https://github.com/St-Gonne/ai-chief-of-staff) | Keep commitments and context across conversations instead of starting again each time. | Design notes, templates and a small script. |
 
 [Ghost Coach](https://github.com/St-Gonne/ghost-coach) is an earlier, paused
