@@ -26,11 +26,14 @@ try the same check on a spreadsheet parser you use.
 [Try the exercise](https://github.com/St-Gonne/extractcheck/blob/main/docs/openpyxl-demo.md) ·
 [See the change and its tests](https://github.com/St-Gonne/extractcheck/pull/4)
 
-One contribution I particularly like came from someone else. An outside
-contributor added tests for invalid dates and daylight-saving changes in the
+[amroquqa99-art added a second case](https://github.com/St-Gonne/extractcheck/pull/7).
+When the workbook has no saved value for B2, the same parser in cached-value
+mode returns only four cells. This time B2 disappears altogether.
+
+In a separate project, [slegarraga](https://github.com/St-Gonne/meetingintel-phone-ingest/pull/11)
+added tests for invalid dates and daylight-saving changes in the
 phone-ingest toolkit. Those are exactly the kinds of details you want caught
 before sorting a pile of recordings by date.
-[Read the contributor's PR](https://github.com/St-Gonne/meetingintel-phone-ingest/pull/11)
 
 ## What I'm working on
 
@@ -38,11 +41,18 @@ before sorting a pile of recordings by date.
 | --- | --- | --- |
 | [MoneyMoney](https://github.com/St-Gonne/moneymoney) | Help my family see what we own, where the numbers come from and what's missing. Includes a simpler view being built for my dad. | Current Clarity source, a runnable local demo with invented data, screenshots and specific contribution issues. Real-data self-hosting still needs work. |
 | [MeetingIntel](https://github.com/St-Gonne/meeting-intelligence-system) | Turn private recordings into notes, follow-ups and a daily brief. | Application source, a model-free inbox demo, terminal instructions and lessons from use. Real-model setup is still an early contributor path. |
+| [MeetingIntel Phone Ingest](https://github.com/St-Gonne/meetingintel-phone-ingest) | Review timing and gaps before joining chunks of a phone recording. | An offline test suite and a CLI for fetching, reviewing and joining recordings. |
+| [Visual Speaker Lab](https://github.com/St-Gonne/visual-speaker-lab) | Explore when a meeting tile gives enough evidence to suggest where speech came from. | Six invented examples and a local HTML report. No video processing or identification. |
 | [Voice ID](https://github.com/St-Gonne/meeting-intelligence-system/blob/main/docs/VOICE_ID.md) | Suggest who spoke, with a person confirming the match and choosing what to retain. | A separate module inside MeetingIntel, a runnable synthetic lifecycle demo and calibration work to help with. |
 | [ExtractCheck](https://github.com/St-Gonne/extractcheck) | Find what a document extractor lost before trusting search built on top of it. | An offline, runnable benchmark using generated documents. |
 | [AI Chief of Staff](https://github.com/St-Gonne/ai-chief-of-staff) | Keep commitments and context across conversations instead of starting again each time. | Design notes, templates and a small script. |
 
-ExtractCheck and the phone-ingestion toolkit use Apache-2.0. MoneyMoney,
+[Ghost Coach](https://github.com/St-Gonne/ghost-coach) is an earlier, paused
+prototype with mock integrations. My [Paisa fork](https://github.com/St-Gonne/paisa)
+carries dependency updates. The [original project](https://github.com/ananthakumaran/paisa)
+is the place to start for Paisa.
+
+ExtractCheck, Visual Speaker Lab and the phone-ingestion toolkit use Apache-2.0. MoneyMoney,
 MeetingIntel application code and Voice ID use MIT, including commercial reuse. Older
 architecture documents have their own terms. Real financial records, recordings and
 personal context stay private.
