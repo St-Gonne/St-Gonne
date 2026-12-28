@@ -9,10 +9,12 @@ software with AI. Mostly things I want to use myself: family finances that are
 scattered across accounts, meetings I don't want to lose track of, and years of
 documents that should be easier to find and make sense of.
 
-The tools here come out of those problems. I work on what they should do and
-keep testing them against what I actually need. AI coding tools write the code.
-Some of it works well, some is still being figured out. I'm sharing the useful
-parts as they become ready.
+I set the product requirements, decide what to test and choose what to
+pursue. AI agents write much of the code and run technical checks. For
+example, OpenAI Codex implemented the [ExtractCheck fidelity suite](https://github.com/St-Gonne/extractcheck/pull/10)
+and ran the parser comparisons. Claude and Replit's agent also contributed
+to projects here. The individual repositories describe those roles and
+credit outside contributors.
 
 ## If your startup reads spreadsheets
 
@@ -26,7 +28,7 @@ try the same check on a spreadsheet parser you use.
 [Try the exercise](https://github.com/St-Gonne/extractcheck/blob/main/docs/openpyxl-demo.md) ·
 [See the change and its tests](https://github.com/St-Gonne/extractcheck/pull/4)
 
-[amroquqa99-art added a second case](https://github.com/St-Gonne/extractcheck/pull/7).
+[amroquqa99-art added a second case](https://github.com/St-Gonne/extractcheck/commit/5280a6651904661405dc9ec12ef3a77ed2db8aab).
 When the workbook has no saved value for B2, the same parser in cached-value
 mode returns only four cells. This time B2 disappears altogether.
 
